@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ydb
-  version: "3.39.1"
+  version: "3.40.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ydb-${{ version }}.tar.gz
-  sha256: 6a6d4e5a7106b918ec8447efefbd37382913ef01532eb0309a42d9a54f3abb4d
+  sha256: 12f61aea96e677ce17bccf361f522786fbc12a121f8cffe0a2c24d471fe510de
 
 build:
   noarch: python
